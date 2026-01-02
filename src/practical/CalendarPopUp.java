@@ -30,5 +30,7 @@ public class CalendarPopUp {
 		{
 			System.out.println(date.getText());
 		}
+		
+		System.out.println();
 	}
 }
