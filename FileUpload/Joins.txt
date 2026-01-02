@@ -1,0 +1,42 @@
+Basic Level (1-40)
+``````````````````
+1. Display all employee names and their department names.
+2. Show department name and location for each employee.
+3. List all departments and the employees in them.
+4. Display employees who don't belong to any department.
+5. List departments that have no employees.
+6. Show employee names and their manager IDs.
+7. Display employees along with their manager names.
+8. List employee names and department numbers.
+9. Find all departments and their locations.
+10. Display department names with corresponding employee jobs.
+11. List employees with their department names and locations.
+12. Show employee name and their department location.
+13. List all employee names, even if they are not assigned to any department.
+14. Display departments along with the number of employees in them
+15. List employees who share the same department.
+16. Show all employee names and their salaries from each department.
+17. Display the job title of each employee along with their department.
+18. Find the department name for each employee, including those without a department.
+19. List department names and count of employees in each.
+20. Display employee names with NULL department or manager.
+21. List employees and their manager IDs using self join.
+22. Show employee and department details using INNER JOIN.
+23. Show employee and department details using LEFT JOIN.
+24. Display employees working in the 'SALES' department.
+25. Show department name and employee count using JOIN.
+26. Display employee names whose department is in 'NEW YORK'.
+27. List departments and employees who work in them using aliases.
+28. Find all employees from department number 10.
+29. Show all employees and departments using FULL OUTER JOIN.
+30. List each department's name and its location with employees listed.
+31. Display employees with NULL manager details.
+32. Find employee names and their corresponding department locations.
+33. Show employee IDs, names, and their department numbers using JOIN.
+34. List all combinations of employees and departments using CROSS JOIN.
+35. Display all employees even if their department is unknown.
+36. List employee details whose job is 'CLERK' and show department.
+37. Show all departments whether or not they have employees.
+38. Show manager ID and names of all employees under them.
+39. List employee names and their managers from same department.
+40. Display employee names and job titles with department names.
